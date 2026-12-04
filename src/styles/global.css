@@ -191,7 +191,7 @@ nav.site-nav .mobile-menu .wrap { display: flex; flex-direction: column; align-i
 .partner-strip-head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
 .partner-strip-head h3 { color: var(--ink); font-size: 22px; }
 .partner-strip-head p { color: var(--ink-muted); font-size: 13px; max-width: 420px; }
-.partner-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.partner-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
 .partner-card { border: 1px solid rgba(18,63,52,0.12); border-radius: 4px; padding: 16px; color: var(--ink); }
 .partner-card .est { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; color: var(--brass-dark); letter-spacing: 0.06em; margin-bottom: 6px; }
 .partner-card h4 { font-family: 'Fraunces', serif; font-size: 16px; font-weight: 600; margin-bottom: 6px; }
