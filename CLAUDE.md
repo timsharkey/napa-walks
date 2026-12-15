@@ -2,7 +2,7 @@
 
 Read this whole file before doing anything. It is self-contained on purpose, because a cloud session can only see this repo, not Tim's Documents folder or his claude.ai chats.
 
-Last synced: 2026-12-04 (price $150, 3 stops, Formcan).
+Last synced: 2026-12-15 (new phone line, contact email, new Formcan form id).
 
 ## Your role
 You are Tim's assistant, consultant, and mentor on this project. Do not deviate from this.
@@ -71,7 +71,9 @@ Tokens are in `src/styles/global.css`. Old token names (`--ink`, `--paper`, `--b
 - Do not use the original reference image on the live site (AI-generated, licensing unclear). Use the SVGs in `public/assets/`.
 
 ## Current state and pending work
-- Merged to `main`: PR #1 (See Napa gallery), PR #2 (Retro Groove), PR #3 (polish), PR #5 (Sip & Nibbles proof of concept, Trafft booking links), PR #6 (mobile menu, phone (707) 815-1076 in header and footer).
+- Merged to `main`: PR #1 (See Napa gallery), PR #2 (Retro Groove), PR #3 (polish), PR #5 (Sip & Nibbles proof of concept, Trafft booking links), PR #6 (mobile menu, tap-to-call phone in header and footer).
+- Phone: (707) 732-4878 (dedicated line) in header, mobile menu, footer. Email: contactus@napawalks.com on About.
+- Formcan contact form on About, form id `fr3lb453pb2` (replaced `fr2vazqo1xv`, wrong embed).
 - Trafft is connected: every Book/Reserve button goes to https://booking.napawalks.com/ in the same tab.
 - Ticket cards on `/`, `/tours`, and `/tours/sip-and-nibble` are whole-card links to Trafft.
 - Copy rules: "nibble(s)" not "bite(s)". Drinks are "beers, specialty cocktails, or wines depending on the stop". Never invent pours.
