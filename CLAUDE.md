@@ -45,7 +45,7 @@ You are Tim's assistant, consultant, and mentor on this project. Do not deviate 
 **Stack:** Astro 5 static site, hosted on Netlify, auto-deploys on push to `main`. Repo: github.com/timsharkey/napa-walks.
 **Tools chosen:** Trafft (booking and payments, live at booking.napawalks.com, Square connected), Formcan (forms and email signups, replaces Brevo, embedded on `/about`), Agiled (operations), Nifty (project management). Domains at GoDaddy, all variants redirect to napawalks.com.
 
-**Current scope (proof of concept, set 2026-10-30):** Only one tour is live: **Sip & Nibbles**, $150 per guest (changed from $125 on 2026-12-04), 2.5 hrs, 21+, max 10 guests, 6-guest minimum. Three stops: Downtown Joe's, Palisades, The Garden (Ristorante Allegria removed 2026-12-04). Hops & Bites is removed from the site for now. Heritage Walk and Boutique Row are hidden (files kept, noindex). Booking happens at https://booking.napawalks.com/ (Trafft, live). Prices on the site must always match Trafft.
+**Current scope (proof of concept, set 2026-10-30):** Only one tour is live: **Sip & Nibbles**, $150 per guest (changed from $125 on 2026-12-04), 2.5 hrs, 21+, max 10 guests, 6-guest minimum. Three stops, in this order: Downtown Joe's, The Garden, Palisades (Ristorante Allegria removed 2026-12-04). Hops & Bites is removed from the site for now. Heritage Walk and Boutique Row are hidden (files kept, noindex). Booking happens at https://booking.napawalks.com/ (Trafft, live). Prices on the site must always match Trafft.
 
 **Pages:** `/` homepage, `/about` (first-draft copy, Tim must review), `/tours`, four tour detail pages, `/see-napa` photo gallery, `/book` redirects to `/#book`. Tour URL slug stays `/tours/sip-and-nibble`.
 
@@ -76,7 +76,7 @@ Tokens are in `src/styles/global.css`. Old token names (`--ink`, `--paper`, `--b
 - Formcan contact form on About, form id `fr3lb453pb2` (replaced `fr2vazqo1xv`, wrong embed).
 - Trafft is connected: every Book/Reserve button goes to https://booking.napawalks.com/ in the same tab.
 - Ticket cards on `/`, `/tours`, and `/tours/sip-and-nibble` are whole-card links to Trafft.
-- Copy rules: "nibble(s)" not "bite(s)". Drinks are "beers, specialty cocktails, or wines depending on the stop". Never invent pours.
+- Copy rules: "nibble(s)" not "bite(s)". Route card sub-lines stay neutral ("Sip + nibble"). Drinks are "beers, specialty cocktails, or wines depending on the stop". Never invent pours.
 - Hops & Bites still lists four stops including Ristorante Allegria. It is hidden (noindex), so it was left alone.
 - **Pending:** hero art sits too far right on wide screens (Tim has a prepared SVG zip; ask before redoing). About page copy still needs Tim's review. See Napa photo permissions. Agiled setup. Heritage Walk and Boutique Row content parked.
 - Known issues: check Fraunces font rendering on every preview. Formcan loads from static.formcan.com, so check the form actually appears on the `/about` preview.
