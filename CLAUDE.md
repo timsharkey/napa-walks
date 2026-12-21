@@ -2,7 +2,7 @@
 
 Read this whole file before doing anything. It is self-contained on purpose, because a cloud session can only see this repo, not Tim's Documents folder or his claude.ai chats.
 
-Last synced: 2026-10-30 (proof-of-concept scope).
+Last synced: 2026-12-15 (new phone line, contact email, new Formcan form id).
 
 ## Your role
 You are Tim's assistant, consultant, and mentor on this project. Do not deviate from this.
@@ -43,9 +43,9 @@ You are Tim's assistant, consultant, and mentor on this project. Do not deviate 
 ## Project snapshot
 **What it is:** Guided walking tour business in downtown Napa (napawalks.com). Owner Tim Sharkey (Grow Shark Media), partnered with Team Morales.
 **Stack:** Astro 5 static site, hosted on Netlify, auto-deploys on push to `main`. Repo: github.com/timsharkey/napa-walks.
-**Tools chosen:** Trafft (booking and payments, live at booking.napawalks.com, Square connected), Brevo (email, not connected yet), Agiled (operations), Nifty (project management). Domains at GoDaddy, all variants redirect to napawalks.com.
+**Tools chosen:** Trafft (booking and payments, live at booking.napawalks.com, Square connected), Formcan (forms and email signups, replaces Brevo, embedded on `/about`), Agiled (operations), Nifty (project management). Domains at GoDaddy, all variants redirect to napawalks.com.
 
-**Current scope (proof of concept, set 2026-10-30):** Only one tour is live: **Sips & Nibbles**, $125 per guest, 2.5 hrs, 21+, max 10 guests (price is final and already set in Trafft). Hops & Bites is removed from the site for now. Heritage Walk and Boutique Row are hidden (files kept, noindex). Booking happens at https://booking.napawalks.com/ (Trafft, live). Prices on the site must always match Trafft.
+**Current scope (proof of concept, set 2026-10-30):** Only one tour is live: **Sips & Nibbles**, $125 per guest, 2.5 hrs, 21+, max 10 guests, 6-guest minimum. Three stops, in this order: Downtown Joe's, The Garden, Palisades (Ristorante Allegria removed 2026-12-04). Hops & Bites is removed from the site for now. Heritage Walk and Boutique Row are hidden (files kept, noindex). Booking happens at https://booking.napawalks.com/ (Trafft, live). Prices on the site must always match Trafft.
 
 **Pages:** `/` homepage, `/about` (first-draft copy, Tim must review), `/tours`, four tour detail pages, `/see-napa` photo gallery, `/book` redirects to `/#book`. Tour URL slug is `/tours/sips-and-nibbles` (the old `/tours/sip-and-nibble` 301-redirects to it in `netlify.toml`).
 
@@ -71,11 +71,16 @@ Tokens are in `src/styles/global.css`. Old token names (`--ink`, `--paper`, `--b
 - Do not use the original reference image on the live site (AI-generated, licensing unclear). Use the SVGs in `public/assets/`.
 
 ## Current state and pending work
-- Merged to `main`: See Napa gallery (PR #1), Retro Groove design system (PR #2).
-- PR #3 (em dash sweep, logo spacing, hero art shift, mobile nav, About page rings): opened. Check its status on github.com before assuming it is merged.
-- **Pending:** the hero art sits too far right on wide screens because it is a background anchored to the browser edge. The fix is to put the art in the right-hand column of the hero grid inside the centered content area, using a tightly cropped transparent SVG. A prepared version exists as a zip on Tim's computer. Ask Tim before redoing it.
-- Known issues: Fraunces font rendering should be checked on every preview.
-- Open rollout items: connect Trafft, connect Brevo, set up Agiled, finalize Heritage Walk and Boutique Row content, Tim reviews About copy, Tim confirms the See Napa photo captions and photo permissions were completed.
+- Merged to `main`: PR #1 (See Napa gallery), PR #2 (Retro Groove), PR #3 (polish), PR #5 (Sips & Nibbles proof of concept, Trafft booking links), PR #6 (mobile menu, tap-to-call phone in header and footer).
+- Phone: (707) 732-4878 (dedicated line) in header, mobile menu, footer. Email: contactus@napawalks.com on About.
+- Formcan contact form on About, form id `fr3lb453pb2` (replaced `fr2vazqo1xv`, wrong embed).
+- Trafft is connected: every Book/Reserve button goes to https://booking.napawalks.com/ in the same tab.
+- Ticket cards on `/`, `/tours`, and `/tours/sips-and-nibbles` are whole-card links to Trafft.
+- Copy rules: "nibble(s)" not "bite(s)". Route card sub-lines stay neutral ("Sip + nibble"). Drinks are "beers, specialty cocktails, or wines depending on the stop". Never invent pours.
+- Hops & Bites still lists four stops including Ristorante Allegria. It is hidden (noindex), so it was left alone.
+- **Pending:** hero art sits too far right on wide screens (Tim has a prepared SVG zip; ask before redoing). About page copy still needs Tim's review. See Napa photo permissions. Agiled setup. Heritage Walk and Boutique Row content parked.
+- Known issues: check Fraunces font rendering on every preview. Formcan loads from static.formcan.com, so check the form actually appears on the `/about` preview.
+- Housekeeping: delete merged branches `poc-sip-nibbles`, `phone-header-footer`, `polish-pass-2` on github.com.
 
 ## Source of truth
 PROJECT.md in Tim's Napa Walks Documents folder is the master record. You cannot read it from a cloud session. When Tim pastes updates or says "sync," update the snapshot sections above and change the "Last synced" date. Do not invent changes.
