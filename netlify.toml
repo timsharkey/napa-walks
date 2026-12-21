@@ -4,3 +4,9 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Old tour URL, renamed to Sips & Nibbles
+[[redirects]]
+  from = "/tours/sip-and-nibble"
+  to = "/tours/sips-and-nibbles"
+  status = 301
