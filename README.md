@@ -21,7 +21,7 @@ Output goes to `dist/`. Netlify runs this automatically on every push (see `netl
 
 ## Where to edit things
 
-- **Tour package pages** (copy, pricing, what's included): `src/pages/tours/heritage-walk.astro`, `sip-and-nibble.astro`, `hops-and-bites.astro`, `boutique-row.astro`
+- **Tour package pages** (copy, pricing, what's included): `src/pages/tours/heritage-walk.astro`, `sips-and-nibbles.astro`, `hops-and-bites.astro`, `boutique-row.astro`
 - **Homepage:** `src/pages/index.astro`
 - **About page:** `src/pages/about.astro`
 - **Booking page (Trafft widget + Brevo form go here):** `src/pages/book.astro`

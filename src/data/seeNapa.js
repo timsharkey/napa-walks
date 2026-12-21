@@ -8,7 +8,7 @@ export const groups = [
     eyebrow: '01 · Along the River',
     title: 'Where downtown meets the water',
     intro: 'The River Walk, the old mill, and a mosaic mural most people walk right past.',
-    link: { href: '/tours/sip-and-nibble', label: 'SEE THE TOUR →' },
+    link: { href: '/tours/sips-and-nibbles', label: 'SEE THE TOUR →' },
     photos: [
       { slug: 'river-walk', alt: 'Two walkers on the Napa River Walk beside the river under a blue sky', caption: 'The Napa River Walk, steps from the Napa River Inn.' },
       { slug: 'china-point', alt: 'Two people standing inside a large circular steel arch at China Point with the river behind them', caption: 'The circular arch at China Point, overlooking the river.' },
@@ -45,10 +45,10 @@ export const groups = [
     id: 'pours',
     eyebrow: '03 · Pours & Plates',
     title: 'Where the tasting happens',
-    intro: 'A few of the rooms you will actually sit down in, on Sip & Nibbles.',
-    link: { href: '/tours/sip-and-nibble', label: 'SEE SIP & NIBBLES →' },
+    intro: 'A few of the rooms you will actually sit down in, on Sips & Nibbles.',
+    link: { href: '/tours/sips-and-nibbles', label: 'SEE SIPS & NIBBLES →' },
     photos: [
-      { slug: 'downtown-joes', alt: 'The tiled corner entrance of Downtown Joe’s with a neon sign in the window', caption: 'Downtown Joe’s, a stop on Sip & Nibbles.' },
+      { slug: 'downtown-joes', alt: 'The tiled corner entrance of Downtown Joe’s with a neon sign in the window', caption: 'Downtown Joe’s, a stop on Sips & Nibbles.' },
       { slug: 'downtown-joes-bar', alt: 'The wooden bar and stools inside Downtown Joe’s', caption: 'Inside Downtown Joe’s.' },
       { slug: 'the-garden-sign', alt: 'The Garden logo painted on a red brick wall', caption: 'The Garden, downtown’s beer garden.' },
       { slug: 'the-garden-hall', alt: 'Long wooden tables under an open, canopied roof at The Garden', caption: 'Long tables under the open roof at The Garden.' },
